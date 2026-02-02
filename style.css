@@ -152,4 +152,12 @@ button{
         width: 350px;
         margin-left: 20px;
     }
+    .containar{
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 15px;
+        margin-left: 20px;
+    }
+    .hedtext{
+        margin-left: 22px;
+    }
 }
